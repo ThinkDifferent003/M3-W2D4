@@ -27,9 +27,9 @@ public class LifeController : MonoBehaviour
         Debug.Log($"La vita è : {health}");
     }
 
-    // Update is called once per frame
-    void Update()
+    public void Death()
     {
-        
+        health = 0;
+       
     }
 }

@@ -27,4 +27,5 @@ public class PlayerController : MonoBehaviour
     {
         rb.velocity = new Vector2(movement.x * speed, rb.velocity.y);
     }
+    
 }
